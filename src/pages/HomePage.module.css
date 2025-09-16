@@ -1,0 +1,68 @@
+/* src/pages/HomePage.module.css */
+.heroSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 90vh; /* Altura da seção principal */
+  padding: 2rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  text-align: center;
+  position: relative; /* Essencial para os cards flutuantes */
+  overflow: hidden; /* Para os cards não sairem da seção */
+}
+
+.topicCard {
+  position: absolute; /* Essencial para o posicionamento livre */
+  padding: 12px 24px;
+  background: rgba(255, 255, 255, 0.1); /* Fundo branco com 90% de transparência */
+  backdrop-filter: blur(10px); /* O efeito de desfoque mágico do vidro */
+  border-radius: 50px; /* Deixa o card com formato de pílula */
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+/* Posição específica para CADA card */
+.card1 {
+  top: 20%;
+  left: 15%;
+}
+
+.card2 {
+  top: 40%;
+  right: 12%;
+}
+
+.card3 {
+  bottom: 25%;
+  left: 20%;
+}
+
+.card4 {
+  bottom: 15%;
+  right: 25%;
+}
+
+.trustedBar {
+  display: flex; /* Usa flexbox para alinhar os itens */
+  align-items: center; /* Centraliza verticalmente */
+  justify-content: center; /* Centraliza horizontalmente */
+  gap: 3rem; /* Espaçamento entre os logos */
+  padding: 2rem;
+  background-color: #111827; /* Cor de fundo escura */
+  color: #9ca3af; /* Cor do texto "Fontes Confiáveis" */
+}
+
+/* src/pages/HomePage.module.css (Adicionar/Substituir) */
+
+.trustedTitle {
+  color: #9ca3af; /* Cinza claro para o título */
+  font-weight: 500;
+}
+
+.sourceName {
+  color: #d1d5db; /* Branco/Cinza um pouco mais claro para os nomes */
+  font-weight: bold;
+}
