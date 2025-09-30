@@ -1,5 +1,4 @@
 // src/pages/HomePage.tsx
-
 import styles from './HomePage.module.css';
 import { Link } from 'react-router-dom';
 import { TopicCard } from '../components/common/TopicCard';
@@ -15,7 +14,7 @@ export function HomePage() {
         <p className={styles.subtitle}>
           Informação validada por especialistas, entregue de forma moderna e segura para você.
         </p>
-        
+
         <div className={styles.ctaContainer}>
           <Link to="/explorar">
             <button className={styles.ctaPrimary}>Explorar Conteúdos</button>
@@ -25,7 +24,6 @@ export function HomePage() {
           </Link>
         </div>
 
-        {/* --- Posicionamento dos Cards Flutuantes --- */}
         <div className={styles.card1}>
           <TopicCard 
             icon={<FaShieldAlt size={18} />}

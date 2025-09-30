@@ -1,9 +1,13 @@
-// src/types/index.ts
+export type PostCategory = 'ISTs' | 'Contraceptivos' | 'Relacionamentos' | 'Consentimento' | 'Campanha';
+export type PostSection = 'specialist' | 'topic' | 'guide';
 
 export interface Post {
   id: string;
-  type: 'video' | 'carousel'; // O post pode ser um vídeo ou um carrossel de imagens
+  type: 'video' | 'carousel';
   title: string;
   author: string;
-  coverImage: string; // URL da imagem de capa ou thumbnail do vídeo
+  coverImage: string;
+  category: PostCategory;
+  featured?: boolean;
+  section: PostSection;
 }

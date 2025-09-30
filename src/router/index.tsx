@@ -1,9 +1,9 @@
-// src/router/index.tsx
 import { createBrowserRouter, RouterProvider } from 'react-router-dom';
-import { MainLayout } from '../components/common/Layout/MainLayout'; // <-- 1. IMPORTE O LAYOUT
+import { MainLayout } from '../components/common/Layout/MainLayout';
 import { LoginPage } from '../pages/LoginPage';
 import { HomePage } from '../pages/HomePage';
 import { ExplorePage } from '../pages/ExplorePage';
+import { DashboardPage } from '../pages/DashboardPage';
 
 const router = createBrowserRouter([
   {
@@ -17,6 +17,10 @@ const router = createBrowserRouter([
       {
         path: '/explorar',
         element: <ExplorePage />,
+      },
+      {
+        path: '/painel',
+        element: <DashboardPage />,
       },
     ],
   },
