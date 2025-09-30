@@ -1,0 +1,29 @@
+/* src/pages/ExplorePage.module.css */
+
+.pageContainer {
+  /* Usamos um padding generoso para dar espaço para o conteúdo respirar */
+  padding: 8rem 2rem 4rem 2rem; 
+  background-color: #f9fafb; /* Um fundo branco/cinza claro, limpo */
+  min-height: 100vh;
+}
+
+.pageTitle {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #111827; /* Cor escura para alto contraste */
+  text-align: center;
+  margin-bottom: 3rem;
+  /* Um detalhe sutil com gradiente no texto */
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.feedGrid {
+  display: grid;
+  /* Esta é a regra que cria o grid responsivo */
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem; /* Aumentamos o espaçamento entre os cards */
+  max-width: 1200px;
+  margin: 0 auto; /* Centraliza o grid na página */
+}

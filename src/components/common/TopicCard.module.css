@@ -1,0 +1,57 @@
+/* src/components/common/TopicCard.module.css */
+
+.topicCard {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 18px;
+  /* O gradiente que vai de uma cor sólida para transparente */
+  background: linear-gradient(
+    to right, /* o gradiente vai da esquerda para a direita */
+    rgba(255, 255, 255, 0.25), /* Começa com mais opacidade */
+    rgba(255, 255, 255, 0.05) /* Termina quase transparente */
+  );
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: white;
+  min-width: 220px;
+  transition: transform 0.2s ease-in-out, background 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+.topicCard:hover {
+  transform: translateY(-5px);
+  background: linear-gradient(
+    to right, 
+    rgba(255, 255, 255, 0.35), /* Fica um pouco mais sólido ao hover */
+    rgba(255, 255, 255, 0.1) 
+  );
+}
+
+.iconWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.textContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  font-weight: 600;
+  font-size: 1rem;
+  margin: 0;
+}
+
+.subtitle {
+  font-size: 0.8rem;
+  opacity: 0.8;
+  margin: 0;
+}

@@ -1,0 +1,102 @@
+/* src/pages/HomePage.module.css */
+
+.heroSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 90vh;
+  padding: 2rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.mainTitle {
+  font-size: 3.5rem;
+  font-weight: 700;
+  max-width: 700px;
+  line-height: 1.2;
+}
+
+.subtitle {
+  font-size: 1.125rem;
+  max-width: 600px;
+  margin-top: 1rem;
+  opacity: 0.9;
+}
+
+.ctaContainer {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2.5rem;
+  perspective: 1000px;
+}
+
+.ctaPrimary, .ctaSecondary {
+  padding: 14px 32px;
+  border: none;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 50px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: all 0.2s ease-in-out;
+}
+
+.ctaPrimary:hover, .ctaSecondary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+.ctaPrimary:active, .ctaSecondary:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.ctaPrimary {
+  background-color: white;
+  color: #6B46C1;
+}
+
+.ctaSecondary {
+  background-color: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+/* --- Posicionamento dos Cards --- */
+.card1, .card2, .card3, .card4 {
+  position: absolute;
+  display: flex; 
+  align-items: center; 
+  justify-content: center;
+}
+
+.card1 { top: 18%; left: 10%; }
+.card2 { top: 25%; right: 10%; }
+.card3 { bottom: 25%; left: 15%; }
+.card4 { bottom: 15%; right: 15%; }
+/* --- Fim do Posicionamento --- */
+
+
+.trustedBar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  padding: 2rem;
+  background-color: #111827;
+}
+
+.trustedTitle {
+  color: #9ca3af;
+  font-weight: 500;
+}
+
+.sourceName {
+  color: #d1d5db;
+  font-weight: bold;
+}
